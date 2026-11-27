@@ -1,0 +1,9 @@
+Machine learning is a branch of artificial intelligence in which systems learn patterns from data instead of following explicitly programmed rules. The three main paradigms are supervised learning, unsupervised learning and reinforcement learning.
+
+In supervised learning, a model is trained on labelled examples, such as emails marked as spam or not spam. Common algorithms include linear regression, decision trees and neural networks. Performance is measured on a held-out test set to check that the model generalises.
+
+Unsupervised learning finds structure in unlabelled data. Clustering algorithms such as k-means group similar items together, while dimensionality reduction methods such as PCA compress data into fewer features.
+
+Overfitting happens when a model memorises the training data and performs poorly on new data. Techniques to reduce overfitting include regularisation, dropout, early stopping and collecting more training data.
+
+Retrieval-augmented generation, or RAG, combines a retriever with a language model. The retriever finds relevant passages from a document collection, and the language model uses them as context to write a grounded answer, which reduces hallucination.

@@ -1,0 +1,8 @@
+[
+ {"question": "What temperature limit does the Paris Agreement set?", "doc": "climate_basics.txt", "keyword": "2 degrees"},
+ {"question": "Why are sea levels rising?", "doc": "climate_basics.txt", "keyword": "melting glaciers"},
+ {"question": "How do solar panels produce electricity?", "doc": "climate_basics.txt", "keyword": "photovoltaic"},
+ {"question": "What is overfitting and how can it be reduced?", "doc": "machine_learning_intro.txt", "keyword": "regularisation"},
+ {"question": "What does RAG combine?", "doc": "machine_learning_intro.txt", "keyword": "retriever"},
+ {"question": "Which algorithm groups similar items in unlabelled data?", "doc": "machine_learning_intro.txt", "keyword": "k-means"}
+]
